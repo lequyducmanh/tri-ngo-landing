@@ -4,7 +4,7 @@ Landing page cho tour tĩnh tâm 1 ngày: Hà Nội – Chùa Địa Tạng Phi 
 
 - Trang chính: `index.html` (HTML/CSS thuần, không cần build)
 - Ảnh: `images/`
-- Logo Enso: `logo.svg`, `tri-ngo-enso-den.png`, `tri-ngo-enso-trang.svg`
+- Logo chùa Địa Tạng Phi Lai Tự (hoa sen): `logo-dia-tang-phi-lai-nau|trang|vang.svg`, bản PNG nền trong suốt; `logo.svg` là biểu tượng tab
 
 Xem trực tuyến: https://lequyducmanh.github.io/tri-ngo-landing/
 
